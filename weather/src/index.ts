@@ -727,7 +727,7 @@ interface bpResponse {
 
 
 
-// Update makeNewRequest to handle different response types
+// Update makeNewRequest to handle different response type
 async function makeNewRequest<T>(url: string): Promise<T | null> {
  
   const headers = {
