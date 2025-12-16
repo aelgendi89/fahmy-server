@@ -1,0 +1,4 @@
+/weather/.env
+/weather/node_modules/
+.vscode/
+/weather/build/
